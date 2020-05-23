@@ -61,3 +61,150 @@ Receipt ---------> { blockHash:
 # 2.getSubjectPresentationStatus
 
 ### Before executing 1.createPresentations.js
+
+<details><summary>Output</summary>
+<p>
+
+```bash
+presentationStatus ------> { exist: false, status: '0' }
+```
+
+</p>
+</details>
+
+### After executing 1.createPresentations.js
+
+<details><summary>Output</summary>
+<p>
+
+```bash
+presentationStatus ------> { exist: true, status: '0' }
+```
+
+</p>
+</details>
+
+## 3.getPresentationList
+
+### Before executing 1.createPresentations.js
+
+<details><summary>Output</summary>
+<p>
+
+```bash
+------ Getting Presentation List ------
+
+(presentationList) Transaction ------> { to: '0x54d1dbfacada17ff39f2bac08e05fbdb4659f671',
+  data:
+   '0xc00dcd0e0000000000000000000000009d68db2f1e7bf4c65dbd31f6cc9f2adeb86d584d',
+  gasLimit: 600000,
+  gasPrice: 0,
+  nonce: '0x0' }
+(subjectPresentationList) Transaction -------> 0x000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000400000000000000000000000000000000000000000000000000000000000000000
+(presentationListresult) TransactionList:  { uint: '0', 'bytes32[]': [] }
+```
+
+</p>
+</details>
+
+### After executing 1.createPresentations.js
+
+<details><summary>Output</summary>
+<p>
+
+```bash
+------ Getting Presentation List ------
+
+(presentationList) Transaction ------> { to: '0x54d1dbfacada17ff39f2bac08e05fbdb4659f671',
+  data:
+   '0xc00dcd0e0000000000000000000000009d68db2f1e7bf4c65dbd31f6cc9f2adeb86d584d',
+  gasLimit: 600000,
+  gasPrice: 0,
+  nonce: '0x0' }
+(subjectPresentationList) Transaction -------> 0x0000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000004000000000000000000000000000000000000000000000000000000000000000015fbc15908149ffdf4b5396d65fdc4100d5085d88e77b6991722ceb7378b2540a
+(presentationListresult) TransactionList:  { uint: '1',
+  'bytes32[]':
+   [ '0x5fbc15908149ffdf4b5396d65fdc4100d5085d88e77b6991722ceb7378b2540a' ] }
+```
+
+</p>
+</details>
+
+## 4.updateSubject1Presentation
+
+### Before executing 1.createPresentations.js
+
+<details><summary>Output</summary>
+<p>
+
+```bash
+(updateSubjectPresentation)The transaction bytes data is:  0xf9014782045680830927c094bd4a2c84edb97be5beff7cd341bd63567e73f8c980b8e4597b2e9b00000000000000000000000054d1dbfacada17ff39f2bac08e05fbdb4659f671000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000600000000000000000000000000000000000000000000000000000000000000044e64af938a02258fcfe216f1b8a72e6bbcf6195694445bbdd180770292a93cfb7417da9570000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000001ca0059a68230ec990f0f417cef055a1985cda3cdc97ae1fab17f41e8174f524257ca02559f48b7e9474cdf94a3265a9589f97d1d182e56f5c0cf239c59954d09f8b97
+presentationStatus of the subject1 ------> { exist: false, status: '0' }
+```
+
+</p>
+</details>
+
+### After executing 1.createPresentations.js
+
+<details><summary>Output</summary>
+<p>
+
+```bash
+(updateSubjectPresentation)The transaction bytes data is:  0xf9014782045880830927c094bd4a2c84edb97be5beff7cd341bd63567e73f8c980b8e4597b2e9b00000000000000000000000054d1dbfacada17ff39f2bac08e05fbdb4659f671000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000600000000000000000000000000000000000000000000000000000000000000044e64af9385fbc15908149ffdf4b5396d65fdc4100d5085d88e77b6991722ceb7378b2540a0000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000001ca0a5c067a341f3cf747707757c5f04f55ffc89a5c9c52ae1bbc23d125acf73a29ba00860a42c44f95784743a26a416c11bd1f4d5aa676be4001fe8b2863536b0435d
+presentationStatus of the subject1 ------> { exist: true, status: '2' }
+```
+
+</p>
+</details>
+
+## 5.updateEntity2Presentation
+
+<details><summary>Output</summary>
+<p>
+
+```bash
+(updateEntity2Presentation)The transaction bytes data is:  0xf9014782034c80830927c094bd4a2c84edb97be5beff7cd341bd63567e73f8c980b8e4597b2e9b00000000000000000000000054d1dbfacada17ff39f2bac08e05fbdb4659f6710000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000006000000000000000000000000000000000000000000000000000000000000000443000dc39b9cf04f63f720f6329b43c113ff4df7f41b402fdad07efd1decb882aafffde8d0000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000001ca067376435d30c709d1ddae3c78e0f3cd2edbcd461a3a515e280c50abcdad41779a0265556f469ccf92a5ebf7bd98f4a6240cbb1801972527e6d61beb097aebd7046
+presentationStatus of the entity2------> { exist: true, status: '1' }
+```
+
+</p>
+</details>
+
+## 6.getEntity2PresentationStatus
+
+### Before executing 1.createPresentations.js
+
+<details><summary>Output</summary>
+<p>
+
+```bash
+presentationStatus ------> { exist: false, status: '0' }
+```
+
+</p>
+</details>
+
+### After executing 1.createPresentations.js
+
+<details><summary>Output</summary>
+<p>
+
+```bash
+presentationStatus ------> { exist: true, status: '1' }
+```
+
+</p>
+</details>
+
+## 7.getPresentationStatus
+
+<details><summary>Output</summary>
+<p>
+
+```bash
+AskDeletion => 2
+```
+
+</p>
+</details>
