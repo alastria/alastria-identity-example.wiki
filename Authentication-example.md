@@ -1,0 +1,37 @@
+# 1.authenticaction
+
+<details><summary>Output</summary>
+<p>
+
+```bash
+------ Example of Authentication ------
+
+	The Alastria token is:
+ { iss: 'did:ala:quor:redT:05c5e87b79022b0b85280efb332f7506d9294fe0',
+  gwu: 'https://regular.telsius.blockchainbyeveris.io:2000',
+  cbu:
+   'https://serviceprovider.alastria.blockchainbyeveris.io/api/login/',
+  iat: 1589913078,
+  ani: 'Alastria network',
+  nbf: 1563782792,
+  exp: 1563783392,
+  jti: 'ze298y42sba' }
+	Is the signedJWT verified? true
+	The Alastria session is:
+ { '@context': 'https://w3id.org/did/v1',
+  iss: 'did:ala:quor:redT:87ff106536c5c129e8a5e1434888eb1c5fb5a927',
+  pku:
+   '0x2e507af01167c98a6accc0cd46ab2a256dd6b6c69ec1c0c28f80fb62e1f7d70233768b0c58dbbdac1fc358b8141c075a520483cf9779e4ea98d13df2833f3767',
+  iat: 1589913078,
+  exp: 1563783392,
+  nbf: 1563782792,
+  data:
+   'eyJ0eXAiOiJKV1QiLCJhbGciOiJFUzI1NksifQ.eyJpc3MiOiJkaWQ6YWxhOnF1b3I6cmVkVDowNWM1ZTg3Yjc5MDIyYjBiODUyODBlZmIzMzJmNzUwNmQ5Mjk0ZmUwIiwiZ3d1IjoiaHR0cHM6Ly9yZWd1bGFyLnRlbHNpdXMuYmxvY2tjaGFpbmJ5ZXZlcmlzLmlvOjIwMDAiLCJjYnUiOiJodHRwczovL3NlcnZpY2Vwcm92aWRlci5hbGFzdHJpYS5ibG9ja2NoYWluYnlldmVyaXMuaW8vYXBpL2xvZ2luLyIsImlhdCI6MTU4OTkxMzA3OCwiYW5pIjoiQWxhc3RyaWEgbmV0d29yayIsIm5iZiI6MTU2Mzc4Mjc5MiwiZXhwIjoxNTYzNzgzMzkyLCJqdGkiOiJ6ZTI5OHk0MnNiYSJ9.vG2h_QOtzYuFQM0NY1L-eOVXY0KPuUqCqj2gfuXhrplJ3xEJdtVOIaZgjYVcO4k44GDDyC2uxL43DncLbm1Z3w',
+  jti: 'ze298y42sba' }
+	The signedAS is:
+ eyJ0eXAiOiJKV1QiLCJhbGciOiJFUzI1NksifQ.eyJAY29udGV4dCI6Imh0dHBzOi8vdzNpZC5vcmcvZGlkL3YxIiwiaXNzIjoiZGlkOmFsYTpxdW9yOnJlZFQ6ODdmZjEwNjUzNmM1YzEyOWU4YTVlMTQzNDg4OGViMWM1ZmI1YTkyNyIsInBrdSI6IjB4MmU1MDdhZjAxMTY3Yzk4YTZhY2NjMGNkNDZhYjJhMjU2ZGQ2YjZjNjllYzFjMGMyOGY4MGZiNjJlMWY3ZDcwMjMzNzY4YjBjNThkYmJkYWMxZmMzNThiODE0MWMwNzVhNTIwNDgzY2Y5Nzc5ZTRlYTk4ZDEzZGYyODMzZjM3NjciLCJpYXQiOjE1ODk5MTMwNzgsImV4cCI6MTU2Mzc4MzM5MiwibmJmIjoxNTYzNzgyNzkyLCJkYXRhIjoiZXlKMGVYQWlPaUpLVjFRaUxDSmhiR2NpT2lKRlV6STFOa3NpZlEuZXlKcGMzTWlPaUprYVdRNllXeGhPbkYxYjNJNmNtVmtWRG93TldNMVpUZzNZamM1TURJeVlqQmlPRFV5T0RCbFptSXpNekptTnpVd05tUTVNamswWm1Vd0lpd2laM2QxSWpvaWFIUjBjSE02THk5eVpXZDFiR0Z5TG5SbGJITnBkWE11WW14dlkydGphR0ZwYm1KNVpYWmxjbWx6TG1sdk9qSXdNREFpTENKalluVWlPaUpvZEhSd2N6b3ZMM05sY25acFkyVndjbTkyYVdSbGNpNWhiR0Z6ZEhKcFlTNWliRzlqYTJOb1lXbHVZbmxsZG1WeWFYTXVhVzh2WVhCcEwyeHZaMmx1THlJc0ltbGhkQ0k2TVRVNE9Ua3hNekEzT0N3aVlXNXBJam9pUVd4aGMzUnlhV0VnYm1WMGQyOXlheUlzSW01aVppSTZNVFUyTXpjNE1qYzVNaXdpWlhod0lqb3hOVFl6Tnpnek16a3lMQ0pxZEdraU9pSjZaVEk1T0hrME1uTmlZU0o5LnZHMmhfUU90ell1RlFNME5ZMUwtZU9WWFkwS1B1VXFDcWoyZ2Z1WGhycGxKM3hFSmR0Vk9JYVpnallWY080azQ0R0REeUMydXhMNDNEbmNMYm0xWjN3IiwianRpIjoiemUyOTh5NDJzYmEifQ.T1fp0Xd9N5J64gDXCnnaPe-G_oAr7l6maKfFofv8URsBXzb2fC0vc_xLytB1AWgk6GYJKfqoIvXod1JV2j2Vkw
+	Is the signedJWT verified? true
+```
+
+</p>
+</details>
