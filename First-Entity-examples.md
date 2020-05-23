@@ -367,7 +367,7 @@ Account unlocked: true
 </p>
 </details>
 
-# 8.isIdentityServiceProvider
+# 8.isIdentityServiceProvider
 
 ### Before executing 4.addIdentityServiceProvider
 
