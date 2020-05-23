@@ -1,4 +1,4 @@
-## FirstEntity / 1.entitiesList
+# 1.entitiesList
 
 <details><summary>Output</summary>
 <p>
@@ -74,7 +74,7 @@ the alastria DID is: did:ala:quor:redT:d2cb24b06139c91ef6b324a49ef844bbe6ccec97
 </details>
 
 
-## FirstEntity / 2.addEntity
+# 2.addEntity
 
 <details><summary>Output</summary>
 <p>
@@ -105,7 +105,7 @@ RECEIPT:  { blockHash:
 </p>
 </details>
 
-## FirstEntity / 3.addIdentityIssuer
+# 3.addIdentityIssuer
 
 <details><summary>Output</summary>
 <p>
@@ -136,7 +136,7 @@ RECEIPT:  { blockHash:
 </p>
 </details>
 
-## FirstEntity / 4.addIdentityServiceProvider
+# 4.addIdentityServiceProvider
 
 <details><summary>Output</summary>
 <p>
@@ -167,7 +167,7 @@ RECEIPT:  { blockHash:
 </p>
 </details>
 
-## FirstEntity / 5.deleteIdentityIssuer
+# 5.deleteIdentityIssuer
 
 ### Case where 3.addIdentityIssuer have already been executed
 
@@ -245,7 +245,7 @@ Error: Transaction has been reverted by the EVM:
 </p>
 </details>
 
-## FirstEntity / 6.deleteIdentityServiceProvider
+# 6.deleteIdentityServiceProvider
 
 ### Case where 4.addIdentityServiceProvider have already been executed
 
@@ -323,7 +323,7 @@ Error: Transaction has been reverted by the EVM:
 </p>
 </details>
 
-## FirstEntity / 7.isIdentiyIssuer
+# 7.isIdentiyIssuer
 
 ### Before executing 3.addIdentityIssuer
 
@@ -367,7 +367,7 @@ Account unlocked: true
 </p>
 </details>
 
-## FirstEntity / 8.isIdentityServiceProvider
+# 8.isIdentityServiceProvider
 
 ### Before executing 4.addIdentityServiceProvider
 
