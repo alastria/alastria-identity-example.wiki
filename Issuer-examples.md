@@ -1,4 +1,4 @@
-## Issuer / 1.addEntity
+# 1.addEntity
 
 <details><summary>Output</summary>
 <p>
@@ -29,7 +29,7 @@ RECEIPT:  { blockHash:
 </p>
 </details>
 
-## Issuer / 2.addIdentityIssuer
+# 2.addIdentityIssuer
 
 <details><summary>Output</summary>
 <p>
@@ -60,7 +60,7 @@ RECEIPT:  { blockHash:
 </p>
 </details>
 
-## Issuer / 3.deleteIdentityIssuer
+# 3.deleteIdentityIssuer
 
 ### Case where 1.addEntity and 2.addIdentityIssuer were executed
 
@@ -139,7 +139,7 @@ Error: Transaction has been reverted by the EVM:
 </p>
 </details>
 
-## Issuer / 4.isIdentityIssuer
+# 4.isIdentityIssuer
 
 ### Case where 1.addEntity and 2.addIdentityIssuer were executed
 
